@@ -22,3 +22,4 @@ Free Arabic AI tools, prompts and Claude skills for everyday people.
 - [majlis-founder-skill](https://github.com/aljnada/majlis-founder-skill): جرّب فكرتك مع ١٠٠ مشتري افتراضي (Arabic edition of Jake Schincariol's founder-skill, MIT)
 - [jobs-prompt](https://github.com/aljnada/jobs-prompt): برومبت كلود للوظائف
 - [linkedin-agent-skill](https://github.com/aljnada/linkedin-agent-skill): Arabic guide on top of Jake Schincariol's LinkedIn skills (MIT)
+- [human-ar](https://github.com/aljnada/human-ar): Arabic humanizer skill for Claude, يخلّي النص العربي يبين إنه إنسان كاتبه
